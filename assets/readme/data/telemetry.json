@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:38:41.730155+00:00",
+ "generated_at": "2026-11-30T07:59:30.770817+00:00",
  "user": {
   "login": "TheBigEye",
   "name": "Green Eye",
@@ -8,7 +8,7 @@
   "html_url": "https://github.com/TheBigEye",
   "public_repos": 40,
   "followers": 40,
-  "following": 50,
+  "following": 51,
   "created_at": "2020-04-07T19:35:57Z",
   "location": "127.0.0.1",
   "company": null,
@@ -17,20 +17,20 @@
   "public_gists": 1
  },
  "totals": {
-  "commits": 2072,
-  "prs": 54,
+  "commits": 2083,
+  "prs": 55,
   "issues": 34,
   "stars": 121,
   "forks": 26,
   "followers": 40,
-  "following": 50,
+  "following": 51,
   "repos": 40,
-  "contributions": 1021,
+  "contributions": 1033,
   "contributed_to": 0,
   "active_days": 228,
   "rank": {
    "grade": "A-",
-   "score": 3508,
+   "score": 3522,
    "percentile": 53
   }
  },
@@ -1503,7 +1503,7 @@
    },
    {
     "d": "2026-09-19",
-    "n": 2,
+    "n": 4,
     "lvl": 1
    },
    {
@@ -1858,11 +1858,16 @@
    },
    {
     "d": "2026-11-29",
-    "n": 3,
-    "lvl": 1
+    "n": 13,
+    "lvl": 2
+   },
+   {
+    "d": "2026-11-30",
+    "n": 0,
+    "lvl": 0
    }
   ],
-  "total": 1021,
+  "total": 1033,
   "best_day": {
    "d": "2026-01-22",
    "n": 60
@@ -1874,13 +1879,13 @@
   "weekday": [
    {
     "day": "Sun",
-    "n": 202,
-    "avg": 3.811320754716981
+    "n": 212,
+    "avg": 4.0
    },
    {
     "day": "Mon",
     "n": 126,
-    "avg": 2.423076923076923
+    "avg": 2.3773584905660377
    },
    {
     "day": "Tue",
@@ -1904,13 +1909,13 @@
    },
    {
     "day": "Sat",
-    "n": 172,
-    "avg": 3.3076923076923075
+    "n": 174,
+    "avg": 3.3461538461538463
    }
   ],
   "hours": [
-   12,
-   6,
+   13,
+   10,
    11,
    16,
    11,
@@ -1935,62 +1940,62 @@
    4
   ],
   "first": "2025-11-30",
-  "last": "2026-11-29"
+  "last": "2026-11-30"
  },
  "languages": [
   {
    "name": "Java",
    "bytes": 2933332,
-   "pct": 57.78477499189371,
+   "pct": 57.69548649315266,
    "repos": 4,
    "color": "#b07219"
   },
   {
    "name": "Python",
    "bytes": 972809,
-   "pct": 19.16371865683432,
+   "pct": 19.13410705638412,
    "repos": 8,
    "color": "#3572A5"
   },
   {
    "name": "C",
-   "bytes": 794854,
-   "pct": 15.658118324624244,
+   "bytes": 795019,
+   "pct": 15.637168917906235,
    "repos": 4,
    "color": "#555555"
   },
   {
    "name": "Shell",
    "bytes": 234924,
-   "pct": 4.627853403636424,
+   "pct": 4.6207024874502425,
    "repos": 2,
    "color": "#89e051"
   },
   {
    "name": "C++",
    "bytes": 59792,
-   "pct": 1.177864376182208,
+   "pct": 1.1760443510651313,
    "repos": 1,
    "color": "#f34b7d"
   },
   {
    "name": "Makefile",
-   "bytes": 34710,
-   "pct": 0.6837649267006363,
+   "bytes": 42401,
+   "pct": 0.833982080036002,
    "repos": 3,
    "color": "#427819"
   },
   {
    "name": "HTML",
    "bytes": 21210,
-   "pct": 0.4178235118213914,
+   "pct": 0.4171778948035094,
    "repos": 2,
    "color": "#e34c26"
   },
   {
    "name": "Assembly",
    "bytes": 12106,
-   "pct": 0.2384805013724547,
+   "pct": 0.2381120035120832,
    "repos": 1,
    "color": "#6E4C13"
   }
@@ -2047,9 +2052,9 @@
    "stars": 3,
    "forks": 0,
    "lang": "C",
-   "pushed": "2026-09-20T00:04:18Z",
+   "pushed": "2026-11-30T02:24:57Z",
    "url": "https://github.com/TheBigEye/minicraft-sdl",
-   "size": 771,
+   "size": 815,
    "topics": []
   },
   {
@@ -2080,6 +2085,53 @@
   }
  ],
  "activity": [
+  {
+   "type": "PullRequestEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-11-30T01:18:20Z",
+   "count": 1,
+   "messages": [
+    ""
+   ],
+   "action": "merged"
+  },
+  {
+   "type": "PullRequestEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-11-30T01:16:46Z",
+   "count": 1,
+   "messages": [
+    ""
+   ],
+   "action": "labeled"
+  },
+  {
+   "type": "PullRequestEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-11-30T01:16:46Z",
+   "count": 1,
+   "messages": [
+    ""
+   ],
+   "action": "opened"
+  },
+  {
+   "type": "PullRequestEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-11-30T01:16:46Z",
+   "count": 1,
+   "messages": [
+    ""
+   ],
+   "action": "assigned"
+  },
+  {
+   "type": "WatchEvent",
+   "repo": "safe-c-project/safe-c",
+   "at": "2026-11-30T00:21:53Z",
+   "count": 1,
+   "messages": []
+  },
   {
    "type": "WatchEvent",
    "repo": "rizonesoft/impossible-os",
@@ -2519,46 +2571,6 @@
    "count": 1,
    "messages": [],
    "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-13T04:09:54Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-13T03:01:20Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-13T03:50:42Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-15T05:18:40Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-15T03:29:10Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
   }
  ],
  "meta": {
@@ -2567,6 +2579,6 @@
   "rate_limit_remaining": "4999",
   "authenticated": true,
   "synthetic": false,
-  "elapsed": 7.49
+  "elapsed": 9.17
  }
 }
