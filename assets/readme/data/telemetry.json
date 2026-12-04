@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:13:52.230542+00:00",
+ "generated_at": "2026-12-04T20:42:01.947846+00:00",
  "user": {
   "login": "TheBigEye",
   "name": "Green Eye",
@@ -20,7 +20,7 @@
   "commits": 2096,
   "prs": 55,
   "issues": 34,
-  "stars": 121,
+  "stars": 122,
   "forks": 26,
   "followers": 40,
   "following": 50,
@@ -30,7 +30,7 @@
   "active_days": 231,
   "rank": {
    "grade": "A-",
-   "score": 3535,
+   "score": 3541,
    "percentile": 53
   }
  },
@@ -1937,14 +1937,14 @@
    13,
    13,
    12,
-   15,
-   9,
+   16,
+   10,
    3,
    0,
    0,
    0,
    0,
-   6,
+   5,
    1,
    0,
    0,
@@ -2069,7 +2069,7 @@
   {
    "name": "minicraft-sdl",
    "desc": "A port of Notch's Minicraft written on C using SDL2",
-   "stars": 3,
+   "stars": 4,
    "forks": 0,
    "lang": "C",
    "pushed": "2026-12-03T05:09:55Z",
@@ -2105,6 +2105,21 @@
   }
  ],
  "activity": [
+  {
+   "type": "PushEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-12-03T03:28:05Z",
+   "count": 1,
+   "messages": [],
+   "ref": "main"
+  },
+  {
+   "type": "DeleteEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-12-03T04:52:41Z",
+   "count": 1,
+   "messages": []
+  },
   {
    "type": "PushEvent",
    "repo": "TheBigEye/minicraft-sdl",
@@ -2574,22 +2589,6 @@
    "count": 1,
    "messages": [],
    "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-15T03:29:51Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-15T00:39:46Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
   }
  ],
  "meta": {
@@ -2598,6 +2597,6 @@
   "rate_limit_remaining": "4999",
   "authenticated": true,
   "synthetic": false,
-  "elapsed": 10.01
+  "elapsed": 8.62
  }
 }
