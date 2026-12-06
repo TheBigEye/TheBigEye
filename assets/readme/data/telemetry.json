@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:17:06.957704+00:00",
+ "generated_at": "2026-12-06T22:44:48.953374+00:00",
  "user": {
   "login": "TheBigEye",
   "name": "Green Eye",
@@ -17,7 +17,7 @@
   "public_gists": 1
  },
  "totals": {
-  "commits": 2111,
+  "commits": 2059,
   "prs": 55,
   "issues": 34,
   "stars": 122,
@@ -25,12 +25,12 @@
   "followers": 40,
   "following": 50,
   "repos": 40,
-  "contributions": 1061,
+  "contributions": 1068,
   "contributed_to": 0,
   "active_days": 234,
   "rank": {
    "grade": "A-",
-   "score": 3556,
+   "score": 3504,
    "percentile": 53
   }
  },
@@ -1858,11 +1858,11 @@
    },
    {
     "d": "2026-12-06",
-    "n": 3,
+    "n": 10,
     "lvl": 1
    }
   ],
-  "total": 1061,
+  "total": 1068,
   "best_day": {
    "d": "2026-01-22",
    "n": 60
@@ -1874,8 +1874,8 @@
   "weekday": [
    {
     "day": "Sun",
-    "n": 215,
-    "avg": 4.056603773584905
+    "n": 222,
+    "avg": 4.188679245283019
    },
    {
     "day": "Mon",
@@ -1913,7 +1913,7 @@
    12,
    14,
    18,
-   13,
+   14,
    4,
    0,
    0,
@@ -1932,7 +1932,7 @@
    0,
    6,
    5,
-   5
+   4
   ],
   "first": "2025-12-07",
   "last": "2026-12-06"
@@ -1941,56 +1941,56 @@
   {
    "name": "Java",
    "bytes": 2933332,
-   "pct": 55.95450286436317,
+   "pct": 55.713681184392364,
    "repos": 4,
    "color": "#b07219"
   },
   {
    "name": "Python",
-   "bytes": 1066376,
-   "pct": 20.341556614283054,
+   "bytes": 1069044,
+   "pct": 20.30468306624942,
    "repos": 8,
    "color": "#3572A5"
   },
   {
    "name": "C",
-   "bytes": 824231,
-   "pct": 15.722542095608993,
+   "bytes": 828470,
+   "pct": 15.735386737959951,
    "repos": 4,
    "color": "#555555"
   },
   {
    "name": "Shell",
-   "bytes": 244151,
-   "pct": 4.657279785867107,
+   "bytes": 257747,
+   "pct": 4.895468424383458,
    "repos": 3,
    "color": "#89e051"
   },
   {
    "name": "Makefile",
-   "bytes": 68585,
-   "pct": 1.3082868147732163,
+   "bytes": 68700,
+   "pct": 1.3048403308482488,
    "repos": 3,
    "color": "#427819"
   },
   {
    "name": "C++",
    "bytes": 59792,
-   "pct": 1.140556757730118,
+   "pct": 1.1356479339458296,
    "repos": 1,
    "color": "#f34b7d"
   },
   {
    "name": "HTML",
    "bytes": 21210,
-   "pct": 0.4045893904110216,
+   "pct": 0.40284808467673006,
    "repos": 2,
    "color": "#e34c26"
   },
   {
    "name": "Assembly",
    "bytes": 12106,
-   "pct": 0.23092688167448505,
+   "pct": 0.22993299920304075,
    "repos": 1,
    "color": "#6E4C13"
   }
@@ -2043,14 +2043,18 @@
   },
   {
    "name": "minicraft-sdl",
-   "desc": "A port of Notch's Minicraft written on C using SDL2",
+   "desc": "A multiplatform port of Notch's Minicraft written in C using SDL",
    "stars": 4,
    "forks": 0,
    "lang": "C",
-   "pushed": "2026-12-06T04:14:03Z",
+   "pushed": "2026-12-06T22:26:18Z",
    "url": "https://github.com/TheBigEye/minicraft-sdl",
-   "size": 996,
-   "topics": []
+   "size": 1000,
+   "topics": [
+    "c",
+    "freebsd",
+    "freedos"
+   ]
   },
   {
    "name": "guanaco-py",
@@ -2080,6 +2084,14 @@
   }
  ],
  "activity": [
+  {
+   "type": "PushEvent",
+   "repo": "TheBigEye/minicraft-sdl",
+   "at": "2026-12-06T04:07:16Z",
+   "count": 1,
+   "messages": [],
+   "ref": "test"
+  },
   {
    "type": "PushEvent",
    "repo": "TheBigEye/minicraft-sdl",
@@ -2554,14 +2566,6 @@
    "count": 1,
    "messages": [],
    "ref": "main"
-  },
-  {
-   "type": "PushEvent",
-   "repo": "TheBigEye/green-debian",
-   "at": "2026-11-16T01:34:11Z",
-   "count": 1,
-   "messages": [],
-   "ref": "main"
   }
  ],
  "meta": {
@@ -2570,6 +2574,6 @@
   "rate_limit_remaining": "4999",
   "authenticated": true,
   "synthetic": false,
-  "elapsed": 9.06
+  "elapsed": 7.47
  }
 }
