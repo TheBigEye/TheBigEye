@@ -1,7 +1,7 @@
 <!-- ═══════════════ ANIMATED README · generated ═══════════════ -->
 
 <p align="center">
-  <a href="https://github.com/TheBigEye"><img src="assets/readme/live/profile-dark.svg?v=202612111008" alt="The whole profile as one terminal session — the picture is ANSI art" width="100%"></a>
+  <a href="https://github.com/TheBigEye"><img src="assets/readme/live/profile-dark.svg?v=202612120546" alt="The whole profile as one terminal session — the picture is ANSI art" width="100%"></a>
 </p>
 
 <!-- ═════════════════════════════ END GENERATED ═════════════════════════════ -->
