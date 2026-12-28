@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T20:35:01.411503+00:00",
+ "generated_at": "2026-12-28T06:04:01.581855+00:00",
  "user": {
   "login": "TheBigEye",
   "name": "Green Eye",
   "bio": "A simple eye with complex ideas",
   "avatar_url": "https://avatars.githubusercontent.com/u/63316583?v=4",
   "html_url": "https://github.com/TheBigEye",
-  "public_repos": 40,
+  "public_repos": 41,
   "followers": 39,
   "following": 50,
   "created_at": "2020-04-07T19:35:57Z",
@@ -17,20 +17,20 @@
   "public_gists": 1
  },
  "totals": {
-  "commits": 2201,
+  "commits": 2203,
   "prs": 56,
   "issues": 34,
   "stars": 123,
   "forks": 26,
   "followers": 39,
   "following": 50,
-  "repos": 40,
-  "contributions": 1143,
+  "repos": 41,
+  "contributions": 1146,
   "contributed_to": 0,
-  "active_days": 249,
+  "active_days": 248,
   "rank": {
    "grade": "A-",
-   "score": 3647,
+   "score": 3653,
    "percentile": 52
   }
  },
@@ -1858,11 +1858,16 @@
    },
    {
     "d": "2026-12-27",
-    "n": 2,
+    "n": 5,
     "lvl": 1
+   },
+   {
+    "d": "2026-12-28",
+    "n": 0,
+    "lvl": 0
    }
   ],
-  "total": 1143,
+  "total": 1146,
   "best_day": {
    "d": "2026-01-22",
    "n": 60
@@ -1874,13 +1879,13 @@
   "weekday": [
    {
     "day": "Sun",
-    "n": 237,
-    "avg": 4.471698113207547
+    "n": 240,
+    "avg": 4.528301886792453
    },
    {
     "day": "Mon",
     "n": 129,
-    "avg": 2.480769230769231
+    "avg": 2.4339622641509435
    },
    {
     "day": "Tue",
@@ -1935,64 +1940,64 @@
    3
   ],
   "first": "2025-12-28",
-  "last": "2026-12-27"
+  "last": "2026-12-28"
  },
  "languages": [
   {
+   "name": "Ruby",
+   "bytes": 7414684,
+   "pct": 52.23644568499059,
+   "repos": 1,
+   "color": "#8b949e"
+  },
+  {
    "name": "Java",
-   "bytes": 2933332,
-   "pct": 51.15728290525132,
+   "bytes": 2914712,
+   "pct": 20.53414482335192,
    "repos": 4,
    "color": "#b07219"
   },
   {
    "name": "C",
    "bytes": 1263319,
-   "pct": 22.032271656457297,
+   "pct": 8.900081827670151,
    "repos": 4,
    "color": "#555555"
   },
   {
    "name": "Python",
    "bytes": 1091427,
-   "pct": 19.03447676888594,
+   "pct": 7.689102759420662,
    "repos": 9,
    "color": "#3572A5"
   },
   {
-   "name": "Shell",
-   "bytes": 271240,
-   "pct": 4.730423087199256,
+   "name": "HTML",
+   "bytes": 931040,
+   "pct": 6.559176411368798,
    "repos": 3,
+   "color": "#e34c26"
+  },
+  {
+   "name": "Shell",
+   "bytes": 271371,
+   "pct": 1.9118085817253416,
+   "repos": 4,
    "color": "#89e051"
+  },
+  {
+   "name": "Roff",
+   "bytes": 122037,
+   "pct": 0.8597506140597762,
+   "repos": 1,
+   "color": "#8b949e"
   },
   {
    "name": "Makefile",
    "bytes": 66916,
-   "pct": 1.1670144200819401,
+   "pct": 0.47142319206817584,
    "repos": 3,
    "color": "#427819"
-  },
-  {
-   "name": "C++",
-   "bytes": 59792,
-   "pct": 1.042771926079553,
-   "repos": 1,
-   "color": "#f34b7d"
-  },
-  {
-   "name": "HTML",
-   "bytes": 21210,
-   "pct": 0.3699022035079495,
-   "repos": 2,
-   "color": "#e34c26"
-  },
-  {
-   "name": "Assembly",
-   "bytes": 12106,
-   "pct": 0.211128527848526,
-   "repos": 1,
-   "color": "#6E4C13"
   }
  ],
  "projects": [
@@ -2573,6 +2578,6 @@
   "rate_limit_remaining": "4999",
   "authenticated": true,
   "synthetic": false,
-  "elapsed": 6.85
+  "elapsed": 7.59
  }
 }
